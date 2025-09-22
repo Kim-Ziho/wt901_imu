@@ -1,0 +1,13 @@
+<launch>
+  <node pkg="wt901_imu_ros1" type="imu_node.py" name="imu_node" output="screen">
+    <param name="port" value="/dev/ttyUSB0" />
+    <param name="frame_id" value="imu_link" />
+    <param name="publish_rate_hz" value="50.0" />
+    <param name="set_device_rate" value="true" />
+    <!-- covariances -->
+    <param name="acc_variance" value="9.617e-03" />
+    <param name="gyro_variance" value="7.615e-07" />
+    <param name="ori_variance_rp" value="7.615e-07" />
+    <param name="ori_variance_y" value="3.046e-04" />
+  </node>
+</launch>
